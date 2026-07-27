@@ -31,3 +31,7 @@ venv/
 *.tar.gz
 data/
 datasets/
+
+# Exceção: dataset público da CS301 turma-3 (UCI, CC BY 4.0 — ver README da pasta)
+!PPG-DS/CS301 - Machine Learning I/turma-3/data/
+!PPG-DS/CS301 - Machine Learning I/turma-3/data/*
