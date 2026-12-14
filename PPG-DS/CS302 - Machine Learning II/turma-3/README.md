@@ -1,0 +1,5 @@
+# CS302 · Machine Learning II · Data Science T3
+
+[10/12/2026 · Aula 1 · Detecção de anomalias](https://github.com/carlosfab/pos-graduacao-sigmoidal/tree/main/compartilhadas/cs302/ds-t3-vc-t1/2026-12-10-aula-01)
+
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/carlosfab/pos-graduacao-sigmoidal/blob/main/compartilhadas/cs302/ds-t3-vc-t1/2026-12-10-aula-01/deteccao-de-anomalias.ipynb)
